@@ -1,0 +1,38 @@
+# ---------- Python ----------
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ---------- Secrets / local settings ----------
+.env
+!.env.example
+
+# ---------- Database (created automatically on first start) ----------
+backend/instance/
+*.sqlite3
+*.db
+
+# ---------- Generated / uploaded files ----------
+backend/static/resumes/
+backend/static/offers/
+backend/exports/
+celerybeat-schedule*
+dump.rdb
+*.log
+
+# ---------- Node / Vue ----------
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ---------- Editors / OS / tools ----------
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini

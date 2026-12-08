@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>
+        Monthly Placement Report
+    </title>
+
+    <style>
+
+        body{
+            font-family: Arial, sans-serif;
+            background:#f5f5f5;
+            color:#333;
+            margin:0;
+            padding:20px;
+        }
+
+        .container{
+            max-width:700px;
+            margin:auto;
+            background:white;
+            padding:25px;
+            border:1px solid #ddd;
+        }
+
+        h1{
+            margin-top:0;
+            text-align:center;
+            color:#222;
+        }
+
+        h3{
+            margin-top:30px;
+            border-bottom:1px solid #ddd;
+            padding-bottom:6px;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:10px;
+        }
+
+        th,
+        td{
+            border:1px solid #ccc;
+            padding:10px;
+            text-align:left;
+        }
+
+        th{
+            background:#efefef;
+        }
+
+        .footer{
+            margin-top:30px;
+            font-size:13px;
+            color:#666;
+            text-align:center;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>
+        Monthly Placement Report
+    </h1>
+
+    <p>
+        <strong>Company :</strong>
+        {{ company_name }}
+    </p>
+
+    <p>
+        <strong>Month :</strong>
+        {{ month_label }}
+    </p>
+
+    <p>
+        <strong>Generated On :</strong>
+        {{ generated_at }}
+    </p>
+
+    <h3>
+        Placement Statistics
+    </h3>
+
+    <table>
+
+        <tr>
+            <th>Item</th>
+            <th>Count</th>
+        </tr>
+
+        <tr>
+            <td>Placement Drives Created</td>
+            <td>{{ drives_conducted }}</td>
+        </tr>
+
+        <tr>
+            <td>Total Applications</td>
+            <td>{{ total_applications }}</td>
+        </tr>
+
+        <tr>
+            <td>Students Selected</td>
+            <td>{{ selected_students }}</td>
+        </tr>
+
+        <tr>
+            <td>Offer Letters Generated</td>
+            <td>{{ offers_generated }}</td>
+        </tr>
+
+        <tr>
+            <td>Placement Ratio</td>
+            <td>{{ placement_ratio }}%</td>
+        </tr>
+
+    </table>
+
+    <h3>
+        Summary
+    </h3>
+
+    <p>
+
+        This report contains the placement activity for
+        <strong>{{ company_name }}</strong>
+        during
+        <strong>{{ month_label }}</strong>.
+
+    </p>
+
+    <p>
+
+        During this month,
+        <strong>{{ drives_conducted }}</strong>
+        placement drive(s) were conducted.
+
+        A total of
+        <strong>{{ total_applications }}</strong>
+        application(s) were received.
+
+        Out of these,
+        <strong>{{ selected_students }}</strong>
+        student(s) were selected and
+        <strong>{{ offers_generated }}</strong>
+        offer letter(s) were generated.
+
+        The overall placement ratio for the month is
+        <strong>{{ placement_ratio }}%</strong>.
+
+    </p>
+
+    <div class="footer">
+
+        Placement Portal Monthly Report
+
+    </div>
+
+</div>
+
+</body>
+</html>
