@@ -41,7 +41,7 @@ You will need **2 terminals** for the basic setup, or **4–5 terminals** for th
 ## 2. Get the code
 
 ```bash
-git clone https://github.com/skshivamkr01-lang/placement-portal.git
+git clone https://github.com/skshivamkr01-lang/Campus-Placement-Portal.git
 cd placement-portal
 ```
 
